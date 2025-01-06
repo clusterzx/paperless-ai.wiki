@@ -32,10 +32,11 @@ http://localhost:3000
 - OpenAI API Key
 - Scan interval (default: every 30 minutes)
 
+
 **Example Video to install the easiest way**
-https://github.com/user-attachments/assets/ea3ffe84-9ab9-43dc-a4df-e0d125941c97
+https://github.com/user-attachments/assets/ddfa74a0-4915-4bfb-ba20-22afe8478d1f
 
 **Example Video to install paperless-ai with Portainer (Stack = Docker Compose file)**
-https://github.com/user-attachments/assets/ddfa74a0-4915-4bfb-ba20-22afe8478d1f
+https://github.com/user-attachments/assets/ea3ffe84-9ab9-43dc-a4df-e0d125941c97
 
 
