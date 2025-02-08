@@ -1,5 +1,3 @@
-# Examples
-
 ## Automated Processing
 1. Upload document to Paperless-ngx
 2. Let Paperless-AI analyze it
