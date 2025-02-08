@@ -1,5 +1,4 @@
-# FAQ
-
+# ->
 **Q: How often does Paperless-AI scan for new documents?**  
 A: Every 30 minutes by default. You can change it according to your needs.
 
