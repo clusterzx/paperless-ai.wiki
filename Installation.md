@@ -1,37 +1,23 @@
-### Installation
-(example videos down below at the end)
+# Installation & Setup
 
-### You can use the easy way
+## Requirements
+- Paperless-ngx installed
+- Docker & Docker Compose
+
+## Setup Instructions
+```bash
+git clone https://github.com/clusterzx/paperless-ai.git
+cd paperless-ai
+docker-compose up -d
+```
+
+or 
+
 ```bash
 docker run -d --name paperless-ai --network bridge -v paperless-ai_data:/app/data -p 3000:3000 --restart unless-stopped clusterzx/paperless-ai
 ```
 
-### Or you can do it manually by yourself:
-
-1. Clone the repository:
-```bash
-git clone https://github.com/clusterzx/paperless-ai.git
-cd paperless-ai
-npm install
-```
-
-2. Start the container:
-```bash
-docker-compose up -d
-```
-
-3. Open your browser and navigate to:
-```
-http://localhost:3000
-```
-
-4. Complete the setup by providing:
-- Paperless-ngx API URL
-- Paperless-ngx API Token
-- Ollama API Data
-    OR
-- OpenAI API Key
-- Scan interval (default: every 30 minutes)
+Access at [localhost:3000](http://localhost:3000)
 
 
 **Example Video to install the easiest way**
